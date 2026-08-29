@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Interactive Timeline | Indian Art & Heritage
+    </title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/timeline.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            INDIAN ART &amp; HERITAGE
+        </a>
+        <div class="nav-links">
+            <a href="index.html">
+                Home
+            </a>
+            <a href="timeline.html" class="active">
+                Timeline
+            </a>
+            <a href="about.html">
+                About
+            </a>
+            <a href="references.html">
+                References
+            </a>
+        </div>
+    </nav>
+    <header class="timeline-hero">
+        <p class="section-label">
+            EXPLORE HISTORY
+        </p>
+        <h1>
+            Interactive Timeline
+        </h1>
+        <p>
+            Travel through more than 4,000 years of Indian art,
+            from the Indus Valley Civilization to the Kingdom of Mysore.
+        </p>
+    </header>
+    <main class="timeline-page">
+        <section class="timeline-intro">
+            <p class="section-label">
+                8 ARTIFACTS • 4,000+ YEARS
+            </p>
+            <h2>
+                A Journey Through Time
+            </h2>
+            <p>
+                Select any artifact to discover its historical background,
+                artistic features, cultural importance and legacy.
+            </p>
+        </section>
+        <section
+            class="timeline-controls"
+            aria-label="Timeline filters">
+            <button
+                type="button"
+                class="timeline-filter active"
+                data-filter="all">
+                All Periods
+            </button>
+            <button
+                type="button"
+                class="timeline-filter"
+                data-filter="ancient">
+                Ancient India
+            </button>
+            <button
+                type="button"
+                class="timeline-filter"
+                data-filter="classical">
+                Classical India
+            </button>
+            <button
+                type="button"
+                class="timeline-filter"
+                data-filter="medieval">
+                Medieval India
+            </button>
+            <button
+                type="button"
+                class="timeline-filter"
+                data-filter="early-modern">
+                Early Modern
+            </button>
+        </section>
+        <section class="timeline-wrapper">
+            <div
+                class="timeline-line"
+                aria-hidden="true">
+            </div>
+            <article
+                class="timeline-item left"
+                data-period="ancient">
+                <div class="timeline-dot">
+                    01
+                </div>
+                <div class="timeline-card">
+                    <div class="timeline-card-image">
+                        <img
+                            src="images/dancing-girl.jpg"
+                            alt="Dancing Girl"
+                            onerror="this.style.display='none'">
+                        <span class="timeline-date">
+                            c. 2500 BCE
+                        </span>
+                    </div>
+                    <div class="timeline-card-content">
+                        <span class="timeline-period">
+                            Indus Valley Civilization
+                        </span>
+                        <h3>
+                            Dancing Girl
+                        </h3>
+                        <p>
+                            A bronze figure demonstrating the metalworking
+                            skill and artistic confidence of the Indus Valley
+                            Civilization.
+                        </p>
+                        <a
+                            class="timeline-button"
+                            href="artifacts/dancing-girl.html">
+                            Explore Artifact
+                            <span>
+                                →
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+            <article
+                class="timeline-item right"
+                data-period="ancient">
+                <div class="timeline-dot">
+                    02
+                </div>
+                <div class="timeline-card">
+                    <div class="timeline-card-image">
+                        <img
+                            src="images/lion-capital.jpg"
+                            alt="Lion Capital of Ashoka"
+                            onerror="this.style.display='none'">
+                        <span class="timeline-date">
+                            c. 250 BCE
+                        </span>
+                    </div>
+                    <div class="timeline-card-content">
+                        <span class="timeline-period">
+                            Mauryan Empire
+                        </span>
+                        <h3>
+                            Lion Capital of Ashoka
+                        </h3>
+                        <p>
+                            The celebrated Mauryan capital from Sarnath,
+                            associated with Emperor Ashoka and later adopted
+                            as India's national emblem.
+                        </p>
+                        <a
+                            class="timeline-button"
+                            href="artifacts/lion-capital.html">
+                            Explore Artifact
+                            <span>
+                                →
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+            <article
+                class="timeline-item left"
+                data-period="classical">
+                <div class="timeline-dot">
+                    03
+                </div>
+                <div class="timeline-card">
+                    <div class="timeline-card-image">
+                        <img
+                            src="images/gandhara-buddha.jpg"
+                            alt="Gandhara Buddha"
+                            onerror="this.style.display='none'">
+                        <span class="timeline-date">
+                            c. 2nd–3rd century CE
+                        </span>
+                    </div>
+                    <div class="timeline-card-content">
+                        <span class="timeline-period">
+                            Gandhara School
+                        </span>
+                        <h3>
+                            Gandhara Buddha
+                        </h3>
+                        <p>
+                            A Buddhist sculpture known for naturalistic
+                            anatomy, flowing robes and Greco-Roman artistic
+                            influence.
+                        </p>
+                        <a
+                            class="timeline-button"
+                            href="artifacts/gandhara-buddha.html">
+                            Explore Artifact
+                            <span>
+                                →
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+            <article
+                class="timeline-item right"
+                data-period="classical">
+                <div class="timeline-dot">
+                    04
+                </div>
+                <div class="timeline-card">
+                    <div class="timeline-card-image">
+                        <img
+                            src="images/sarnath-buddha.jpg"
+                            alt="Sarnath Buddha"
+                            onerror="this.style.display='none'">
+                        <span class="timeline-date">
+                            c. 5th century CE
+                        </span>
+                    </div>
+                    <div class="timeline-card-content">
+                        <span class="timeline-period">
+                            Gupta / Sarnath School
+                        </span>
+                        <h3>
+                            Sarnath Buddha
+                        </h3>
+                        <p>
+                            A refined Gupta-period representation emphasizing
+                            spiritual calm, idealized proportions and serenity.
+                        </p>
+                        <a
+                            class="timeline-button"
+                            href="artifacts/sarnath-buddha.html">
+                            Explore Artifact
+                            <span>
+                                →
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+            <article
+                class="timeline-item left"
+                data-period="medieval">
+                <div class="timeline-dot">
+                    05
+                </div>
+                <div class="timeline-card">
+                    <div class="timeline-card-image">
+                        <img
+                            src="images/chola-nataraja.jpg"
+                            alt="Chola Nataraja"
+                            onerror="this.style.display='none'">
+                        <span class="timeline-date">
+                            c. 11th century CE
+                        </span>
+                    </div>
+                    <div class="timeline-card-content">
+                        <span class="timeline-period">
+                            Chola Dynasty
+                        </span>
+                        <h3>
+                            Chola Nataraja
+                        </h3>
+                        <p>
+                            The dancing form of Shiva, representing a major
+                            achievement of South Indian bronze casting and
+                            sacred art.
+                        </p>
+                        <a
+                            class="timeline-button"
+                            href="artifacts/chola-nataraja.html">
+                            Explore Artifact
+                            <span>
+                                →
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+            <article
+                class="timeline-item right"
+                data-period="medieval">
+                <div class="timeline-dot">
+                    06
+                </div>
+                <div class="timeline-card">
+                    <div class="timeline-card-image">
+                        <img
+                            src="images/konark-wheel.jpg"
+                            alt="Konark Sun Temple Wheel"
+                            onerror="this.style.display='none'">
+                        <span class="timeline-date">
+                            13th century CE
+                        </span>
+                    </div>
+                    <div class="timeline-card-content">
+                        <span class="timeline-period">
+                            Eastern Ganga Dynasty
+                        </span>
+                        <h3>
+                            Konark Sun Temple Wheel
+                        </h3>
+                        <p>
+                            A monumental stone wheel combining architecture,
+                            symbolism and detailed sculptural design.
+                        </p>
+                        <a
+                            class="timeline-button"
+                            href="artifacts/konark-wheel.html">
+                            Explore Artifact
+                            <span>
+                                →
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+            <article
+                class="timeline-item left"
+                data-period="early-modern">
+                <div class="timeline-dot">
+                    07
+                </div>
+                <div class="timeline-card">
+                    <div class="timeline-card-image">
+                        <img
+                            src="images/hampi-chariot.jpg"
+                            alt="Hampi Stone Chariot"
+                            onerror="this.style.display='none'">
+                        <span class="timeline-date">
+                            16th century CE
+                        </span>
+                    </div>
+                    <div class="timeline-card-content">
+                        <span class="timeline-period">
+                            Vijayanagara Empire
+                        </span>
+                        <h3>
+                            Hampi Stone Chariot
+                        </h3>
+                        <p>
+                            An iconic architectural sculpture from the
+                            Vittala Temple complex, representing Vijayanagara
+                            craftsmanship.
+                        </p>
+                        <a
+                            class="timeline-button"
+                            href="artifacts/hampi-chariot.html">
+                            Explore Artifact
+                            <span>
+                                →
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+            <article
+                class="timeline-item right"
+                data-period="early-modern">
+                <div class="timeline-dot">
+                    08
+                </div>
+                <div class="timeline-card">
+                    <div class="timeline-card-image">
+                        <img
+                            src="images/tipu-sultan-sword.jpg"
+                            alt="Tipu Sultan's Sword"
+                            onerror="this.style.display='none'">
+                        <span class="timeline-date">
+                            18th century CE
+                        </span>
+                    </div>
+                    <div class="timeline-card-content">
+                        <span class="timeline-period">
+                            Kingdom of Mysore
+                        </span>
+                        <h3>
+                            Tipu Sultan's Sword
+                        </h3>
+                        <p>
+                            A historic weapon associated with Tipu Sultan,
+                            reflecting craftsmanship and the political history
+                            of late-eighteenth-century Mysore.
+                        </p>
+                        <a
+                            class="timeline-button"
+                            href="artifacts/tipu-sultan-sword.html">
+                            Explore Artifact
+                            <span>
+                                →
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <section class="timeline-end">
+            <p class="section-label">
+                TIMELINE COMPLETE
+            </p>
+            <h2>
+                Eight Windows Into History
+            </h2>
+            <p>
+                These eight artifacts offer a glimpse into the artistic,
+                technological and cultural heritage of India across more
+                than four thousand years.
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p>
+            Interactive Timeline of Indian Art &amp; Heritage
+        </p>
+        <p>
+            Educational Project
+        </p>
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="js/timeline.js"></script>
+</body>
+</html>

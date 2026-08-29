@@ -1,0 +1,65 @@
+
+/* PHASE 4 — ARTIFACT IMAGE SYSTEM */
+
+.artifact-image-container {
+    position: relative;
+    width: 100%;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eee7d8;
+    border: 1px solid #c9b18b;
+    overflow: hidden;
+}
+
+.artifact-main-image {
+    width: 100%;
+    height: 520px;
+    object-fit: contain;
+    display: block;
+    background: #eee7d8;
+    transition: transform .45s ease, filter .45s ease;
+}
+
+.artifact-main-image:hover {
+    transform: scale(1.025);
+}
+
+.artifact-image-caption {
+    margin-top: 12px;
+    font-size: .78rem;
+    line-height: 1.5;
+    color: #6b5a47;
+}
+
+.artifact-image-caption a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.image-credit {
+    font-size: .72rem;
+    letter-spacing: .02em;
+    color: #806d56;
+}
+
+.image-credit strong {
+    color: #3a2c21;
+}
+
+.image-error {
+    padding: 40px;
+    text-align: center;
+    color: #5b4a39;
+}
+
+@media (max-width: 800px) {
+    .artifact-image-container {
+        min-height: 360px;
+    }
+
+    .artifact-main-image {
+        height: 360px;
+    }
+}

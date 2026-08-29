@@ -1,0 +1,237 @@
+.reference-intro {
+    max-width: 850px;
+    margin: 0 auto 70px;
+    text-align: center;
+}
+
+.reference-intro p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #4a4038;
+}
+
+.reference-section {
+    margin-bottom: 120px;
+}
+
+.reference-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    margin-top: 50px;
+}
+
+.reference-card {
+    background: #f8f3e9;
+    border: 1px solid #cbb58c;
+    padding: 35px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.reference-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 12px 30px rgba(44, 36, 30, 0.08);
+}
+
+
+.reference-number {
+    display: block;
+
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+
+    color: #80653f;
+
+    margin-bottom: 18px;
+}
+
+
+.reference-card h3 {
+    font-size: 1.5rem;
+
+    color: #2c241e;
+
+    margin-bottom: 12px;
+}
+
+
+.reference-card .source-type {
+    display: block;
+
+    font-size: 0.85rem;
+    font-weight: 700;
+
+    color: #98743e;
+
+    margin-bottom: 18px;
+}
+
+
+.reference-card p {
+    font-size: 1rem;
+    line-height: 1.75;
+
+    color: #4a4038;
+
+    margin-bottom: 22px;
+}
+
+.source-link {
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: #2c241e;
+
+    font-weight: 700;
+
+    padding-bottom: 7px;
+
+    border-bottom: 1px solid #98743e;
+
+    transition: 0.3s ease;
+}
+
+
+.source-link:hover {
+    color: #98743e;
+
+    padding-left: 5px;
+}
+
+.image-credit-box {
+    margin-top: 45px;
+
+    border: 1px solid #cbb58c;
+
+    background: #f8f3e9;
+
+    padding: 45px;
+}
+
+
+.image-credit-box h3 {
+    color: #2c241e;
+
+    font-size: 1.6rem;
+
+    margin-bottom: 20px;
+}
+
+
+.image-credit-box p {
+    color: #4a4038;
+
+    line-height: 1.8;
+
+    margin-bottom: 15px;
+}
+
+.methodology-box {
+    margin-top: 45px;
+
+    padding: 55px;
+
+    background: #eee2cc;
+
+    border-left: 5px solid #98743e;
+}
+
+
+.methodology-box h3 {
+    font-size: 1.8rem;
+
+    color: #2c241e;
+
+    margin-bottom: 20px;
+}
+
+
+.methodology-box p {
+    font-size: 1.1rem;
+
+    line-height: 1.9;
+
+    color: #4a4038;
+
+    margin-bottom: 20px;
+}
+
+
+.methodology-list {
+    margin-top: 25px;
+
+    padding-left: 25px;
+}
+
+
+.methodology-list li {
+    margin-bottom: 12px;
+
+    line-height: 1.7;
+
+    color: #4a4038;
+}
+
+.reference-note {
+    margin-top: 35px;
+
+    padding: 30px;
+
+    border: 1px dashed #b99965;
+
+    background: #fbf7ef;
+
+    color: #4a4038;
+
+    line-height: 1.8;
+}
+
+
+.reference-note p {
+    margin-bottom: 15px;
+}
+
+
+.reference-note p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 800px) {
+
+    .reference-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reference-card {
+        padding: 30px;
+    }
+
+    .image-credit-box,
+    .methodology-box {
+        padding: 35px 25px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .reference-intro {
+        margin-bottom: 50px;
+    }
+
+    .reference-card h3 {
+        font-size: 1.35rem;
+    }
+
+    .reference-section {
+        margin-bottom: 80px;
+    }
+
+}
